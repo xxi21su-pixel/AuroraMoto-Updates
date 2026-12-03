@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "packageName": "待确认",
+  "versionName": "0.0.0",
+  "versionCode": 0,
+  "minSupportedVersionCode": 0,
+  "forceUpdate": false,
+  "apkUrl": "",
+  "sha256": "",
+  "sizeBytes": 0,
+  "releaseNotes": [
+    "Aurora Moto 更新服务初始化"
+  ]
+}
