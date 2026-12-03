@@ -2,7 +2,7 @@
   "version": "0.0.2",
   "versionCode": 2,
   "name": "Aurora Moto 0.0.2",
-  "changelog": "优化首次启动顺序与首屏响应；车辆电源按钮精简为“启动电源 / 关闭电源”；车辆设防状态及锁定/解锁图标整体居中展示。",
-  "apkUrl": "https://raw.githubusercontent.com/xxi21su-pixel/AuroraMoto-Updates/main/AuroraMoto.apk",
-  "releaseUrl": "https://github.com/xxi21su-pixel/AuroraMoto-Updates"
+  "changelog": "优化首次启动顺序与首屏响应；精简车辆电源按键文案；调整车辆设防状态居中展示。",
+  "apkUrl": "https://github.com/xxi21su-pixel/AuroraMoto-Updates/releases/download/v0.0.2/AuroraMoto.apk",
+  "releaseUrl": "https://github.com/xxi21su-pixel/AuroraMoto-Updates/releases/tag/v0.0.2"
 }
